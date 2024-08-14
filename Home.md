@@ -1,1 +1,12 @@
-Welcome to the GRUPO4-2024-PROYINF wiki!
+# Wiki Grupo 04
+Los elementos trabajados son los siguientes:
+* [Objetivos y criterios de éxito](objetivos-criterios)
+* [Diagrama de contexto](diagrama-contexto)
+* [Modelo de dominio](modelo-dominio)
+* [Diagramas de secuencia](diagramas-secuencia)
+* [MVC](mvc)
+
+En el siguiente apartado se dará a conocer un prototipo del funcionamiento del sistema:
+* [Prototipo del sistema](Prototipo-del-sistema)
+
+* [Resultados finales](Resultados-finales)
