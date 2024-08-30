@@ -2,8 +2,9 @@
 
 
 
-![stakeholders](https://github.com/user-attachments/assets/8de39c81-8d7b-4b2e-963e-725bc8ba2bb7)
+![stakeholders](https://github.com/user-attachments/assets/f888880a-a1e2-41b2-9915-211423a534f6)
 
+Para la primera etapa de desarrollo tenemos el producto al día y listo para continuar ser desarrollado
 
 ![oportunity](https://github.com/user-attachments/assets/9d8a715f-81e9-47cd-93ce-a933964f5985)
 
