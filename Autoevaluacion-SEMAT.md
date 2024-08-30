@@ -17,6 +17,7 @@ Ahora mismo a pesar de tener completado el producto en su primera fase, nuestros
 
 ![WORK](https://github.com/user-attachments/assets/f7641615-f984-44ca-92d1-5885af2f21f2)
 
+Actualmente nos encontramos en este paso el cual consiste de identificar los riesgos del proyecto en conjunto  de impactos, probabilidades y estados.
 
 ![way of working](https://github.com/user-attachments/assets/0ec8b706-c563-4462-8d83-6445e6e78e32)
 
