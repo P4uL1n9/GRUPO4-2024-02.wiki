@@ -6,8 +6,10 @@
 
 Para la primera etapa de desarrollo tenemos el producto al día y listo para continuar ser desarrollado
 
-![oportunity](https://github.com/user-attachments/assets/9d8a715f-81e9-47cd-93ce-a933964f5985)
 
+![oportunity](https://github.com/user-attachments/assets/29ce26a4-d007-44b8-99f6-c51e83d7aaa8)
+
+Del mismo modo al haber ya presentado la primera etapa del producto, podemos afirmar que hemos cumplido con las expectativas esperadas para dicha etapa.
 
 ![software](https://github.com/user-attachments/assets/cb415e3d-bad2-4fd0-9753-33c4cd3d9071)
 
