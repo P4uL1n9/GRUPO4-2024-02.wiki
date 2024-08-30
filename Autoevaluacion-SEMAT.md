@@ -21,6 +21,7 @@ Actualmente nos encontramos en este paso el cual consiste de identificar los rie
 
 ![way of working](https://github.com/user-attachments/assets/0ec8b706-c563-4462-8d83-6445e6e78e32)
 
+Recién comenzaremos con la segunda etapa de este proyecto por lo que aun no hemos logrado avances mas que desarrollar esta autoevaluación a nuestro progreso.
 
 ![team](https://github.com/user-attachments/assets/f1b63308-99b9-4e69-9add-d42f21acac71)
 
