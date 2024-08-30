@@ -9,5 +9,7 @@ Los elementos trabajados son los siguientes:
 En el siguiente apartado se dará a conocer un prototipo del funcionamiento del sistema:
 * [Prototipo del sistema](Prototipo-del-sistema)
 * [Resultados finales](Resultados-finales)
+
+Los puntos a trabajar acerca de la retrospectiva del proyecto fueron: 
 * [Autoevaluación Semat](Autoevaluacion-SEMAT)
 * [Riesgos identificados](Riesgos-identificados)
