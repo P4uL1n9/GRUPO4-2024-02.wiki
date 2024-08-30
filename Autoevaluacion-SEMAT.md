@@ -25,4 +25,6 @@
 
 ## Alphas prioritarios
 
-Nuestro grupo considero como los dos alphas más prioritarios:
+Basado en el análisis anteriormente realizado, se llego a la conclusión de que los dos alphas más prioritarios serían:
+* Trabajo
+* Sistema de software
