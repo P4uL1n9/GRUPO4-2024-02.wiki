@@ -25,6 +25,7 @@ Recién comenzaremos con la segunda etapa de este proyecto por lo que aun no hem
 
 ![team](https://github.com/user-attachments/assets/f1b63308-99b9-4e69-9add-d42f21acac71)
 
+Al ser un nuevo equipo aun nos encontramos en la etapa de poder comunicarnos y organizarnos de manera correcta, esto incluido poder comunicar los problemas que se tengan en el momento sobre cosas relacionadas al proyecto.
 
 ![recuarment](https://github.com/user-attachments/assets/8f7f9508-6342-4d3a-9bbc-3dcd9a7ca48c)
 
