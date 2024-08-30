@@ -13,6 +13,7 @@ Del mismo modo al haber ya presentado la primera etapa del producto, podemos afi
 
 ![software](https://github.com/user-attachments/assets/cb415e3d-bad2-4fd0-9753-33c4cd3d9071)
 
+Ahora mismo a pesar de tener completado el producto en su primera fase, nuestros stakeholders desean una versión mas extendida del producto por lo que aun no existe el deseo de salir al aire.
 
 ![WORK](https://github.com/user-attachments/assets/f7641615-f984-44ca-92d1-5885af2f21f2)
 
