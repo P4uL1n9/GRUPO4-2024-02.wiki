@@ -22,5 +22,3 @@ Probabilidad: Media
 Estado del riesgo: Activa
 
 ***
-
-### Último riesgo
