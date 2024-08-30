@@ -27,7 +27,9 @@ Recién comenzaremos con la segunda etapa de este proyecto por lo que aun no hem
 
 Al ser un nuevo equipo aun nos encontramos en la etapa de poder comunicarnos y organizarnos de manera correcta, esto incluido poder comunicar los problemas que se tengan en el momento sobre cosas relacionadas al proyecto.
 
-![recuarment](https://github.com/user-attachments/assets/8f7f9508-6342-4d3a-9bbc-3dcd9a7ca48c)
+![recuarment](https://github.com/user-attachments/assets/ac5b33f1-3f08-4575-9812-ae959b3aa7e0)
+
+Existen un riesgo en particular que implica un gran problema para el producto final, este corresponde a la seguridad de los datos de los usuarios por lo que nosotros consideramos es un problema que obstaculiza el desarrollo del producto.
 
 
 ## Alphas prioritarios
@@ -35,3 +37,5 @@ Al ser un nuevo equipo aun nos encontramos en la etapa de poder comunicarnos y o
 Basado en el análisis anteriormente realizado, se llego a la conclusión de que los dos alphas más prioritarios serían:
 * Trabajo
 * Sistema de software
+
+Consideramos por un lado que el trabajo aun esta en su etapa de desarrollo por lo que es importante poder completar esta etiqueta y por el otro tenemos el sistema de software que en si tiene una directa relación con el trabajo, pues necesitamos identificar sus falencias y seguir completando con los requerimientos de nuestros stakeholders.
