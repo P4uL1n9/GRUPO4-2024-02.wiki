@@ -1,4 +1,20 @@
 # Wiki Grupo 04
+Los elementos trabajados este semestre **(actualización)** son los siguientes:
+* [Objetivos y criterios de éxito **(actualizado)**](Objetivos-y-criterios-de-exito-actualizado)
+* [Actores relevantes](Actores-relevantes)
+* [Diagrama de contexto **(actualizado)**](Diagrama-de-contexto-actualizado)
+* [Modelo de dominio **(actualizado)**](Modelo-de-dominio-actualizado)
+* [Proceso descrito por el cliente](Proceso-descrito-por-el-cliente)
+
+Los puntos a trabajar acerca de la retrospectiva del proyecto fueron: 
+* [Autoevaluación Semat](Autoevaluacion-SEMAT)
+* [Riesgos identificados](Riesgos-identificados)
+
+
+***
+
+## Puntos trabajados originales
+
 Los elementos trabajados son los siguientes:
 * [Objetivos y criterios de éxito](objetivos-criterios)
 * [Diagrama de contexto](diagrama-contexto)
@@ -9,7 +25,3 @@ Los elementos trabajados son los siguientes:
 En el siguiente apartado se dará a conocer un prototipo del funcionamiento del sistema:
 * [Prototipo del sistema](Prototipo-del-sistema)
 * [Resultados finales](Resultados-finales)
-
-Los puntos a trabajar acerca de la retrospectiva del proyecto fueron: 
-* [Autoevaluación Semat](Autoevaluacion-SEMAT)
-* [Riesgos identificados](Riesgos-identificados)
