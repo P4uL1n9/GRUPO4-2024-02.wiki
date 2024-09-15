@@ -2,12 +2,16 @@ Los riesgos identificados en nuestro proyecto ordenados del más prioritario al 
 
 **1. Deficiencias en la Calidad del Software**
 
+Existe el riesgo de que el software desarrollado no cumpla con los estándares de calidad esperados, afectando la satisfacción del usuario final y la adopción del producto.
+
 * Impacto: Alto
 * Probabilidad de Ocurrencia: Alta
 * Exposición: Muy Alto
 * Estado del Riesgo: Activo y mitigado
 
 **2. Retraso en la Integración del Sistema**
+
+La integración de diferentes componentes del sistema podría demorarse, impactando negativamente el cronograma de despliegue en producción.
 
 * Impacto: Alto
 * Probabilidad de Ocurrencia: Media
@@ -16,6 +20,8 @@ Los riesgos identificados en nuestro proyecto ordenados del más prioritario al 
 
 **3. Comunicación Ineficiente entre los Miembros del Equipo**
 
+Falta de comunicación efectiva entre los miembros del equipo, lo que puede generar malentendidos, retrasos y problemas de coordinación.
+
 * Impacto: Medio
 * Probabilidad de Ocurrencia: Alta
 * Exposición: Alto
@@ -23,12 +29,16 @@ Los riesgos identificados en nuestro proyecto ordenados del más prioritario al 
 
 **4. Falta de Involucramiento de las Partes Interesadas**
 
+El bajo compromiso o participación de las partes interesadas puede llevar a una falta de alineación con los requisitos del cliente y expectativas no cumplidas.
+
 * Impacto: Medio
 * Probabilidad de Ocurrencia: Media
 * Exposición: Medio
 * Estado del Riesgo: Activo y mitigado
 
 **5. Problemas de Compatibilidad Técnica**
+
+Dificultades para integrar el sistema con plataformas o tecnologías existentes, lo que podría requerir ajustes adicionales y tiempo extra.
 
 * Impacto: Alto
 * Probabilidad de Ocurrencia: Baja
