@@ -37,10 +37,12 @@
 Basado en el análisis anteriormente realizado, se llego a la conclusión de que los dos alphas más prioritarios serían:
 
 ### Forma de trabajo
-Escribir aquí
+
+* **Justificación:** La Way of Working es fundamental porque define cómo el equipo trabaja y colabora para desarrollar el sistema de software. Una forma de trabajo eficiente y bien estructurada es clave para maximizar la productividad, minimizar errores y asegurar la entrega a tiempo de las funcionalidades requeridas. Actualmente, aunque se sigue una metodología ágil, hay áreas de mejora, especialmente en la documentación y las prácticas de pruebas.
 
 ### Sistema de software
-Escribir aquí
+
+* **Justificación:** El Alpha de Software System es crucial porque representa el núcleo del proyecto: el sistema de software que se está desarrollando. Aunque algunas funcionalidades clave ya han sido implementadas, el sistema aún no está completamente integrado ni probado en un entorno real. La estabilidad y la funcionalidad completa del sistema son esenciales para asegurar que se cumplan los objetivos del proyecto, como mejorar la visualización de datos médicos en tiempo real y permitir la interacción eficiente de los usuarios.
 
 
 
