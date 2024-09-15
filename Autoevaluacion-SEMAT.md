@@ -36,7 +36,7 @@
 
 Basado en el análisis anteriormente realizado, se llego a la conclusión de que los dos alphas más prioritarios serían:
 
-### Trabajo
+### Forma de trabajo
 Escribir aquí
 
 ### Sistema de software
