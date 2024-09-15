@@ -44,6 +44,3 @@ Basado en el análisis anteriormente realizado, se llego a la conclusión de que
 
 * **Justificación:** El Alpha de Software System es crucial porque representa el núcleo del proyecto: el sistema de software que se está desarrollando. Aunque algunas funcionalidades clave ya han sido implementadas, el sistema aún no está completamente integrado ni probado en un entorno real. La estabilidad y la funcionalidad completa del sistema son esenciales para asegurar que se cumplan los objetivos del proyecto, como mejorar la visualización de datos médicos en tiempo real y permitir la interacción eficiente de los usuarios.
 
-
-
-Consideramos por un lado que el trabajo aun esta en su etapa de desarrollo por lo que es importante poder completar esta etiqueta y por el otro tenemos el sistema de software que en si tiene una directa relación con el trabajo, pues necesitamos identificar sus falencias y seguir completando con los requerimientos de nuestros stakeholders.
