@@ -5,6 +5,7 @@ Los elementos trabajados este semestre **(actualización)** son los siguientes:
 * [Diagrama de contexto **(actualizado)**](Diagrama-de-contexto-actualizado)
 * [Modelo de dominio **(actualizado)**](Modelo-de-dominio-actualizado)
 * [Proceso descrito por el cliente](Proceso-descrito-por-el-cliente)
+* [Planning Pocker](Planning-pocker)
 
 Los puntos a trabajar acerca de la retrospectiva del proyecto fueron: 
 * [Autoevaluación Semat](Autoevaluacion-SEMAT)
