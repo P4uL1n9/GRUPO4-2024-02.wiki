@@ -19,7 +19,7 @@ _**Estimación de las Historias de Usuario Restantes**_
 
 * **Estimación:** 3 puntos.
 
-* **Justificación: ** La funcionalidad de rotación de volúmenes implica un desarrollo moderado. Se necesita ajustar la visualización en tiempo real, pero no requiere una lógica de negocio compleja. Hay cierta complejidad en integrar la rotación fluida en la interfaz de usuario.
+* **Justificación:** La funcionalidad de rotación de volúmenes implica un desarrollo moderado. Se necesita ajustar la visualización en tiempo real, pero no requiere una lógica de negocio compleja. Hay cierta complejidad en integrar la rotación fluida en la interfaz de usuario.
 
 
 * **_HU006: Guardar Vistas Personalizadas de Volúmenes_**
