@@ -1,4 +1,20 @@
-Los riesgos identificados en nuestro proyecto fueron:
+Los riesgos identificados en nuestro proyecto ordenados del más prioritario al menos son:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ### Falta de seguridad y privacidad en los datos
 La información de las imágenes puede contener información altamente sensible, lo que podría poner en riesgo la privacidad del paciente. 
