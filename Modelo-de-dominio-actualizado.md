@@ -1,1 +1,3 @@
 ![image](https://github.com/user-attachments/assets/5625f837-1164-4da9-be2b-3d20443360e6)
+
+Justificación cambio: luego de discutir entre los integrantes del grupo, decidimos modificar el modelo de dominio a uno que sea más representativo del proyecto en general. El motivo se debe a que ciertas clases conceptuales correspondían más bien a componentes del software, lo que había que evitar a la hora de elaborar un modelo de dominio.
