@@ -35,7 +35,13 @@
 ## Alphas prioritarios
 
 Basado en el análisis anteriormente realizado, se llego a la conclusión de que los dos alphas más prioritarios serían:
-* Trabajo
-* Sistema de software
+
+### Trabajo
+Escribir aquí
+
+### Sistema de software
+Escribir aquí
+
+
 
 Consideramos por un lado que el trabajo aun esta en su etapa de desarrollo por lo que es importante poder completar esta etiqueta y por el otro tenemos el sistema de software que en si tiene una directa relación con el trabajo, pues necesitamos identificar sus falencias y seguir completando con los requerimientos de nuestros stakeholders.
