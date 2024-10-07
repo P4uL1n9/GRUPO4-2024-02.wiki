@@ -1,6 +1,4 @@
-<p align="center">
 ![contexto](https://github.com/user-attachments/assets/4533e6c0-af3e-43d8-abda-a2b6adb4761c)
-</p>
 
 
 Supuestos:
