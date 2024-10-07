@@ -1,6 +1,7 @@
 <p align="center">
-![imagen](https://github.com/user-attachments/assets/8bd96697-52ae-4d83-972f-21a4b2fc6499)
+![contexto](https://github.com/user-attachments/assets/4533e6c0-af3e-43d8-abda-a2b6adb4761c)
 </p>
+
 
 Supuestos:
 
