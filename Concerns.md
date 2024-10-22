@@ -8,7 +8,7 @@
 
 * **Análisis del diseño actual:** Si el sistema no está bien optimizado, puede experimentar demoras o bloqueos al manipular imágenes en 3D. Un cambio necesario sería implementar técnicas de paralelización o el uso de bibliotecas gráficas optimizadas.
 
-* **Trade-offs:** Hay un trade-off entre rendimiento y simplicidad. Optimizar el rendimiento conlleva agregar más complejidad a la solución, lo que podría dificultar futuras modificaciones. Un riesgo asociado es que la optimización excesiva limite la flexibilidad del sistema.
+* **Trade-offs y riesgos:** Existe un trade-off entre la optimización del rendimiento y la simplicidad de la arquitectura. Si se enfoca demasiado en la optimización, el sistema podría volverse menos flexible, dificultando futuras modificaciones o la integración de nuevas funcionalidades. El riesgo asociado es que una arquitectura muy optimizada podría no adaptarse bien a los cambios futuros, requiriendo un rediseño completo.
 
 
 
@@ -22,7 +22,7 @@
 
 * **Análisis del diseño actual:** Si el diseño no maneja adecuadamente diferentes versiones de DICOM o no tiene un motor de búsqueda eficiente, esto afectará la experiencia del usuario. Se podrían implementar mejoras como el uso de una base de datos indexada o caché para mejorar la velocidad de búsqueda.
 
-* **Trade-offs:** Mejorar la interoperabilidad puede agregar complejidad en la gestión de versiones de archivos, haciendo más complicado mantener el sistema. El riesgo es que, al integrar nuevas versiones o formatos, se introduzcan errores de compatibilidad.
+* **Trade-offs y riesgos:** El trade-off aquí es entre interoperabilidad y complejidad. Aumentar la capacidad del sistema para manejar múltiples formatos puede hacer que el código sea más complejo, lo que podría aumentar la probabilidad de errores o problemas de compatibilidad en el futuro. Un riesgo potencial es que cada actualización de formato DICOM necesite ajustes importantes en el sistema, lo que aumenta el costo de mantenimiento.
 
 
 3. **Concern 3: Medición anatómica y herramientas de manipulación de imagen**
@@ -35,15 +35,14 @@
 
 * **Análisis del diseño actual:** Si las herramientas de medición no están correctamente implementadas o si no hay una capa de validación de datos, los resultados pueden ser inexactos. Un cambio necesario sería agregar pruebas automáticas para verificar la exactitud de las herramientas.
 
-* **Trade-offs:** Existe un trade-off entre precisión y disponibilidad. Implementar medidas adicionales para garantizar precisión podría ralentizar el sistema o reducir la disponibilidad de otras funciones mientras se realiza un cálculo. El riesgo es que el sistema sea percibido como lento si se sobrecarga con demasiadas validaciones.
-
+* **Trade-offs y riesgos:** El trade-off aquí es entre precisión y rendimiento. Garantizar una precisión extrema podría hacer que el sistema sea más lento si no se implementan medidas adecuadas para optimizar el procesamiento. Un riesgo asociado es que el sistema se vuelva inutilizable en casos de gran carga de trabajo, reduciendo su confiabilidad y disponibilidad.
 
 ***
 
 **Conclusión de los Trade-offs y Riesgos Potenciales**
 
-* **Modificabilidad vs. Rendimiento:** Agregar más funcionalidades o herramientas de visualización puede reducir el rendimiento, especialmente en el manejo de imágenes en 3D y MIP/MPR. Un riesgo potencial es que el sistema se vuelva lento y menos útil en aplicaciones en tiempo real.
+* **Modificabilidad vs. Rendimiento:** Mejorar el rendimiento en la visualización 3D y procesamiento de imágenes puede hacer que la arquitectura sea menos flexible, dificultando futuros cambios o ampliaciones.
 
-* **Interoperabilidad vs. Complejidad:** Aumentar la capacidad del sistema para trabajar con diferentes versiones de DICOM puede incrementar la complejidad, lo que introduce el riesgo de errores en la implementación de nuevas funciones.
+* **Interoperabilidad vs. Complejidad:** Al aumentar la capacidad para manejar diferentes versiones de archivos DICOM, se incrementa la complejidad del sistema, lo que podría resultar en errores de compatibilidad o mayores costos de mantenimiento.
 
-* **Precisión vs. Disponibilidad:** Asegurar la máxima precisión en las herramientas de medición podría requerir más tiempo de procesamiento, lo que afectaría la disponibilidad general del sistema.
+* **Precisión vs. Disponibilidad:**  Incrementar la precisión de las herramientas de medición y manipulación de imágenes podría afectar negativamente el rendimiento del sistema, especialmente bajo alta carga.
