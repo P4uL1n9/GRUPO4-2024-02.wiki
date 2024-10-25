@@ -6,6 +6,8 @@ Los elementos trabajados este semestre **(actualización)** son los siguientes:
 * [Modelo de dominio **(actualizado)**](Modelo-de-dominio-actualizado)
 * [Proceso descrito por el cliente](Proceso-descrito-por-el-cliente)
 * [Planning Pocker](Planning-pocker)
+* [Desarrollo de HU's](Desarrolo-de-HU's)
+* [Selección de endpoints y resultado de pruebas](Selección-de-endpoints-y-resultado-de-pruebas)
 * [Concerns](Concerns)
 
 Los puntos a trabajar acerca de la retrospectiva del proyecto fueron: 
