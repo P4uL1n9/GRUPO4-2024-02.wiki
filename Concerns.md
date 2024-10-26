@@ -6,7 +6,7 @@
 
 * **Impacto en decisiones de arquitectura:** Se requiere una arquitectura que soporte procesamiento intensivo en términos de capacidad de cálculo (posiblemente usando GPU), y que sea flexible para integrar diferentes métodos de visualización. Es necesario optimizar el manejo de imágenes y datos en tiempo real.
 
-* **Análisis del diseño actual:** Si el sistema no está bien optimizado, puede experimentar demoras o bloqueos al manipular imágenes en 3D. Un cambio necesario sería implementar técnicas de paralelización o el uso de bibliotecas gráficas optimizadas.
+* **Análisis del diseño actual:** Nuestro sistema utiliza una arquitectura de microservicios basado en java, utilizando librerías públicas para la visualización de imágenes dicom, tales como Three, o dicomParser. En términos de rendimiento, las librerías implementadas realizan un trabajo suficiente, aunque se podría obtener mejor rendimiento implementando código y servicios de otros lenguajes de programación (como C++).
 
 * **Trade-offs y riesgos:** Existe un trade-off entre la optimización del rendimiento y la simplicidad de la arquitectura. Si se enfoca demasiado en la optimización, el sistema podría volverse menos flexible, dificultando futuras modificaciones o la integración de nuevas funcionalidades. El riesgo asociado es que una arquitectura muy optimizada podría no adaptarse bien a los cambios futuros, requiriendo un rediseño completo.
 
@@ -20,7 +20,7 @@
 
 * **Impacto en decisiones de arquitectura:** La arquitectura debe incluir un módulo de indexación que permita acceder rápidamente a la información DICOM. También debe ser capaz de integrar nuevas versiones del formato DICOM sin necesidad de grandes cambios.
 
-* **Análisis del diseño actual:** Si el diseño no maneja adecuadamente diferentes versiones de DICOM o no tiene un motor de búsqueda eficiente, esto afectará la experiencia del usuario. Se podrían implementar mejoras como el uso de una base de datos indexada o caché para mejorar la velocidad de búsqueda.
+* **Análisis del diseño actual:** Nuestro diseño soporta el formato DICOM entregado por el cliente, y, de ser necesario, puede llegar a adaptarse a diferentes formatos con un par de modificaciones.
 
 * **Trade-offs y riesgos:** El trade-off aquí es entre interoperabilidad y complejidad. Aumentar la capacidad del sistema para manejar múltiples formatos puede hacer que el código sea más complejo, lo que podría aumentar la probabilidad de errores o problemas de compatibilidad en el futuro. Un riesgo potencial es que cada actualización de formato DICOM necesite ajustes importantes en el sistema, lo que aumenta el costo de mantenimiento.
 
@@ -33,7 +33,7 @@
 
 * **Impacto en decisiones de arquitectura:** La arquitectura debe permitir una integración robusta de estas herramientas sin afectar el rendimiento general del sistema. Además, debe asegurar que la manipulación de imágenes no genere errores que afecten la precisión de los datos mostrados.
 
-* **Análisis del diseño actual:** Si las herramientas de medición no están correctamente implementadas o si no hay una capa de validación de datos, los resultados pueden ser inexactos. Un cambio necesario sería agregar pruebas automáticas para verificar la exactitud de las herramientas.
+* **Análisis del diseño actual:** Nuestro diseño hace uso de librerías para la manipulación de imágenes, por lo que es relativamente sencillo encontrar herramientas robustas que permitan realizar las acciones solicitadas con precisión suficiente.
 
 * **Trade-offs y riesgos:** El trade-off aquí es entre precisión y rendimiento. Garantizar una precisión extrema podría hacer que el sistema sea más lento si no se implementan medidas adecuadas para optimizar el procesamiento. Un riesgo asociado es que el sistema se vuelva inutilizable en casos de gran carga de trabajo, reduciendo su confiabilidad y disponibilidad.
 
