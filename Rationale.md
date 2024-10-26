@@ -1,0 +1,3 @@
+Los endpoints testeados en el Hito 3 fueron la funcionalidad del registro y login. Dichos tests resultaron en OKs para todos los tests, por lo que dichas características funcionan bien y no requieren modificación de código.
+
+Respecto a los artefactos, nuestro análisis del diseño concluyó que nuestra aproximación al problema es suficiente para lo que se está pidiendo, por lo que no es necesario hacer cambios a la arquitectura, sus artefactos, o las HUs.
