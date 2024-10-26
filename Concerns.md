@@ -33,7 +33,7 @@
 
 * **Impacto en decisiones de arquitectura:** La arquitectura debe permitir una integración robusta de estas herramientas sin afectar el rendimiento general del sistema. Además, debe asegurar que la manipulación de imágenes no genere errores que afecten la precisión de los datos mostrados.
 
-* **Análisis del diseño actual:** Nuestro diseño hace uso de librerías para la manipulación de imágenes, por lo que es relativamente sencillo encontrar herramientas robustas que permitan realizar las acciones solicitadas con precisión suficiente.
+* **Análisis del diseño actual:** Nuestro diseño hace uso de librerías para la manipulación de imágenes, por lo que es relativamente sencillo encontrar herramientas robustas que permitan realizar las acciones solicitadas con precisión suficiente, como lo sería el cambio de contraste y el cambio a colores negativos, que ya están implementados.
 
 * **Trade-offs y riesgos:** El trade-off aquí es entre precisión y rendimiento. Garantizar una precisión extrema podría hacer que el sistema sea más lento si no se implementan medidas adecuadas para optimizar el procesamiento. Un riesgo asociado es que el sistema se vuelva inutilizable en casos de gran carga de trabajo, reduciendo su confiabilidad y disponibilidad.
 
