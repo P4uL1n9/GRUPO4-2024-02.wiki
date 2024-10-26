@@ -43,6 +43,6 @@
 
 * **Modificabilidad vs. Rendimiento:** Mejorar el rendimiento en la visualización 3D y procesamiento de imágenes puede hacer que la arquitectura sea menos flexible, dificultando futuros cambios o ampliaciones.
 
-* **Interoperabilidad vs. Complejidad:** Al aumentar la capacidad para manejar diferentes versiones de archivos DICOM, se incrementa la complejidad del sistema, lo que podría resultar en errores de compatibilidad o mayores costos de mantenimiento.
+* **Interoperabilidad vs. Complejidad:** Al aumentar la capacidad para manejar un mayor volumen de imágenes DICOM, se incrementa la complejidad del sistema, lo que podría resultar en  mayores costos de producción.
 
 * **Precisión vs. Disponibilidad:**  Incrementar la precisión de las herramientas de medición y manipulación de imágenes podría afectar negativamente el rendimiento del sistema, especialmente bajo alta carga.
