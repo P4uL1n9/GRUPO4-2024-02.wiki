@@ -6,7 +6,7 @@
 
 * **Impacto en decisiones de arquitectura:** Se requiere una arquitectura que soporte procesamiento intensivo en términos de capacidad de cálculo (posiblemente usando GPU), y que sea flexible para integrar diferentes métodos de visualización. Es necesario optimizar el manejo de imágenes y datos en tiempo real.
 
-* **Análisis del diseño actual:** Nuestro sistema utiliza una arquitectura de microservicios basado en java, utilizando librerías públicas para la visualización de imágenes dicom, tales como Three, o dicomParser. En términos de rendimiento, las librerías implementadas realizan un trabajo suficiente, aunque se podría obtener mejor rendimiento implementando código y servicios de otros lenguajes de programación (como Python).
+* **Análisis del diseño actual:** Nuestro sistema utiliza una arquitectura por capas basado en java, utilizando librerías públicas para la visualización de imágenes dicom, tales como Three, o dicomParser. En términos de rendimiento, las librerías implementadas realizan un trabajo suficiente, aunque se podría obtener mejor rendimiento implementando código y servicios de otros lenguajes de programación (como Python).
 
 * **Trade-offs y riesgos:** Existe un trade-off entre la optimización del rendimiento y la simplicidad de la arquitectura. Si se enfoca demasiado en la optimización, el sistema podría volverse menos flexible, dificultando futuras modificaciones o la integración de nuevas funcionalidades. El riesgo asociado es que una arquitectura muy optimizada podría no adaptarse bien a los cambios futuros, requiriendo un rediseño completo.
 
