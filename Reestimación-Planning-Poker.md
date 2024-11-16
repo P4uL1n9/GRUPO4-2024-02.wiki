@@ -14,7 +14,7 @@ Para las estimaciones, utilizaremos una escala de puntos de historia de 1 a 10:
 
 * 10 puntos: Tarea extremadamente compleja, con alto nivel de incertidumbre y riesgos elevados.
 
-**Estimación Revisada de las Historias de Usuario**
+**Reestimación de las Historias de Usuario**
 
 * **HU005: Visualización de volúmenes médicos en tres direcciones ortogonales**
 
@@ -42,3 +42,42 @@ Para las estimaciones, utilizaremos una escala de puntos de historia de 1 a 10:
 * **Estimación:** 5 puntos.
 
 * **Justificación:** Requiere manejo de generación de imágenes de alta calidad y configuración de formatos de exportación. Implica esfuerzo técnico moderado y riesgos gestionables.
+
+
+***
+**Justificación de Cambios y Análisis de Precisión**
+
+* **HU005: Visualización de volúmenes médicos en tres direcciones ortogonales**
+
+* **Cambio:** De 3 a 10 puntos.
+
+* **Justificación del Cambio:** Inicialmente se subestimó su complejidad y criticidad. Requiere sincronización en tiempo real y ajustes dinámicos, lo que implica un esfuerzo significativo y riesgos altos.
+
+* **Análisis:** La subestimación inicial se debió a una falta de análisis de las dependencias técnicas y la complejidad inherente a sincronizar vistas ortogonales en tiempo real. La escala revisada corrige esta subestimación al asignar 10 puntos, reflejando el esfuerzo y los riesgos reales.
+
+
+* **HU006: Guardar vistas personalizadas de volúmenes**
+
+* **Cambio:** De 4 a 5 puntos.
+
+* **Justificación:** Se ajustó ligeramente para reflejar mejor el esfuerzo técnico necesario en almacenamiento persistente y recuperación de datos.
+
+* **Análisis:** La complejidad del manejo de almacenamiento persistente fue ligeramente subestimada en Hito 2. El ajuste a 5 puntos refleja mejor la carga de trabajo necesaria para garantizar que las configuraciones personalizadas funcionen sin errores.
+
+
+* **HU007: Ajuste de opacidad en visualización de volúmenes**
+
+* **Cambio:** De 2 a 3 puntos.
+
+* **Justificación:** La escala revisada permite diferenciar mejor esta tarea como de complejidad baja-moderada debido a los ajustes gráficos en tiempo real.
+
+* **Análisis:** La estimación inicial fue precisa, pero la escala revisada mejora la diferenciación entre tareas simples y moderadas, justificando el ajuste a 3 puntos.
+
+
+* **HU008: Exportar capturas de pantalla de las vistas ortogonales**
+
+* **Cambio:** Se mantuvo en 5 puntos.
+
+* **Justificación:** La estimación inicial ya reflejaba adecuadamente la complejidad técnica de generar imágenes de alta calidad y manejar formatos de exportación.
+
+* **Análisis:** La estimación original fue adecuada, reflejando correctamente la complejidad técnica de la funcionalidad. La escala revisada confirma esta precisión al mantener el valor.
