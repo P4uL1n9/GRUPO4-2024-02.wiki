@@ -10,7 +10,7 @@ Los elementos trabajados este semestre **(actualización)** son los siguientes:
 * [Selección de endpoints y resultado de pruebas](Selección-de-endpoints-y-resultado-de-pruebas)
 * [Concerns](Concerns)
 * [Rationale Modificaciones Hito 4](Rationale-Modificaciones-Hito-4)
-* Reestimación HU Planning Poker
+* [Reestimación HU Planning Poker](Reestimación-HU-Planning-Poker)
 
 Los puntos a trabajar acerca de la retrospectiva del proyecto fueron: 
 * [Autoevaluación Semat](Autoevaluacion-SEMAT)
