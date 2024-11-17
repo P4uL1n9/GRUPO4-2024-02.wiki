@@ -11,6 +11,7 @@ Los elementos trabajados este semestre **(actualización)** son los siguientes:
 * [Concerns](Concerns)
 * [Rationale Modificaciones Hito 4](Rationale-Modificaciones-Hito-4)
 * [Reestimación Planning Poker](Reestimación-Planning-Poker)
+* [Quality issues](Quality-issues)
 
 Los puntos a trabajar acerca de la retrospectiva del proyecto fueron: 
 * [Autoevaluación Semat](Autoevaluacion-SEMAT)
