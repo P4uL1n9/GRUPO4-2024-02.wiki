@@ -12,6 +12,7 @@ Los elementos trabajados este semestre **(actualización)** son los siguientes:
 * [Rationale Modificaciones Hito 4](Rationale-Modificaciones-Hito-4)
 * [Reestimación Planning Poker](Reestimación-Planning-Poker)
 * [Quality issues](Quality-issues)
+* [Pruebas de carga con Apache JMeter](Pruebas-Apache-JMeter)
 
 Los puntos a trabajar acerca de la retrospectiva del proyecto fueron: 
 * [Autoevaluación Semat](Autoevaluacion-SEMAT)
