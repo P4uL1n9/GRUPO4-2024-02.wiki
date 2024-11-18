@@ -4,8 +4,9 @@ Para el sonarqube decidimos utilizar la zona principal de la pagina, el dicomvie
 Para el primer problema tenemos como sugerencia de la aplicación, que los Non-interactive DOM elements no deberian tener un handler interactivo. 
 Severidad:
 
-Reliability MEDIUM
-Maintainability LOW
+-Reliability: MEDIUM
+
+-Maintainability: LOW
 
 De lo anterior tenemos un riesgo medio en la reliability que resalta el código y un riesgo bajo para Maintainability.
 ![why](https://github.com/user-attachments/assets/c09e0044-90b5-49ce-b110-16cc1d4ab2bf)
@@ -18,7 +19,7 @@ Como grupo decidimos que no es un problema tan significativo que merezca ser abo
 Para el segundo problema tenemos como sugerencia de la aplicación, que JSX list components no deberían usar array indexes como key
 Severidad:
 
-Maintainability MEDIUM
+-Maintainability: MEDIUM
 
 De lo anterior tenemos un riesgo medio en Maintainability 
 ![image](https://github.com/user-attachments/assets/b03da8d2-c5ce-4381-a95d-0f8e86d857f4)
