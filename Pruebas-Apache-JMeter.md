@@ -1,9 +1,7 @@
-Se hicieron 3 sets de pruebas en Apache Jmeter.
+Prueba 1: Login válido.
+Prueba 2: Login fallido.
+Prueba 3: Registro fallido.
 
-La primera era para registro válido, el segundo para registro fallido, y el tercero para login fallido. Se bomberdearon 100 requests en un tiempo de 30 segundos, pero todos los requests fallaron.
+Se realizaron 100 tests en un tiempo límite de 30 segundos, con la esperanza de que el tiempo de respuesta promedio fuese menor a 1 segundo.
 
-En Apache salía que era un problema interno del server, y en el terminal salía que los valores de email o name estaban indefinidos.
-
-Esto nos indica que debe haber un problema en la manera que están definidos dichos valores en el backend, por lo que no importa cómo escribiéramos el POST, el request siempre va a fallar.
-
-Lamentablemente no es mucho el análisis que se puede hacer con estos resultados. Habría que revisar y cambiar cosas del backend antes de intentarlo de nuevo.
+Como se puede observar en los gráficos (en la carpeta loadtests), el tiempo de respuesta fluctúa entre los 15 y los 20 milisegundos, por lo que podemos decir que cumple con lo esperado.
